@@ -1,7 +1,7 @@
 # FacePDFViewer
 Online PDF viewer using Computer Vision to make the user scroll the pages with the head movements without using the mouse.
 
-<img width="600" height="338" alt="image" src="https://github.com/user-attachments/assets/2ee7ff90-92d4-4400-acf9-4c4643d5dc26" />
+<img width="600" height="338" alt="1hV7omOIIOC_vdbFB0HVJ4w" src="https://github.com/user-attachments/assets/06c25352-3c63-4b93-8bc9-1b8e78371f8d" />
 
 ------
 
